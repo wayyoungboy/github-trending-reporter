@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-30",
+  "total_repos": 16,
+  "repositories": [
+    {
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 28896,
+      "forks": 2971,
+      "stars_today": 1221,
+      "built_by": [
+        "rudycelekli",
+        "github-actions",
+        "injectifytest",
+        "claude"
+      ],
+      "llm_summary": "Claude漏洞检测与安全测试技能包"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 330041,
+      "forks": 29412,
+      "stars_today": 826,
+      "built_by": [
+        "arimu1",
+        "claude",
+        "arittr",
+        "clkao"
+      ],
+      "llm_summary": "代理技能框架与开发方法论"
+    },
+    {
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "language": "Python",
+      "stars": 68339,
+      "forks": 6349,
+      "stars_today": 622,
+      "built_by": [
+        "omerarslan0",
+        "yuh-yang",
+        "hito0512",
+        "AiMiDi",
+        "claude"
+      ],
+      "llm_summary": "软件代理原生能力框架"
+    },
+    {
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 73126,
+      "forks": 9656,
+      "stars_today": 353,
+      "built_by": [
+        "iomgaa-ycz",
+        "basil-k-aji-dev",
+        "readlnh",
+        "Linxiushen"
+      ],
+      "llm_summary": "两小时训练64M大模型"
+    },
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 20435,
+      "forks": 2388,
+      "stars_today": 175,
+      "built_by": [
+        "minupalaniappan",
+        "cursoragent",
+        "ericzakariasson",
+        "poteto",
+        "djiang-jq"
+      ],
+      "llm_summary": "Cursor插件规范与官方库"
+    },
+    {
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 213122,
+      "forks": 11324,
+      "stars_today": 655,
+      "built_by": [
+        "abimaelmartell",
+        "mogery",
+        "claude",
+        "nickscamara",
+        "rafaelsideguide"
+      ],
+      "llm_summary": "智能代理数据基础设施"
+    },
+    {
+      "owner": "nginx",
+      "name": "nginx",
+      "full_name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 33896,
+      "forks": 8592,
+      "stars_today": 94,
+      "built_by": [
+        "VBart",
+        "arut",
+        "mdounin",
+        "vl-homutov",
+        "pluknet"
+      ],
+      "llm_summary": "高性能Web服务器开源代码"
+    },
+    {
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "full_name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 13192,
+      "forks": 3928,
+      "stars_today": 101,
+      "built_by": [
+        "dependabot",
+        "rkazants",
+        "mvafin",
+        "ilyachur",
+        "ilya-lavrenov"
+      ],
+      "llm_summary": "AI推理优化部署工具包"
+    },
+    {
+      "owner": "cathrynlavery",
+      "name": "diagram-design",
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 75642,
+      "forks": 5203,
+      "stars_today": 530,
+      "built_by": [
+        "mvanhorn",
+        "rudycelekli",
+        "claude",
+        "github-actions"
+      ],
+      "llm_summary": "编辑器专业图表设计工具"
+    },
+    {
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 77648,
+      "forks": 6971,
+      "stars_today": 552,
+      "built_by": [
+        "dependabot",
+        "tmchow",
+        "claude",
+        "iliaal"
+      ],
+      "llm_summary": "跨平台AI研究总结代理"
+    },
+    {
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 14450,
+      "forks": 1759,
+      "stars_today": 332,
+      "built_by": [
+        "JLXIA",
+        "davideast",
+        "dalmaer",
+        "Emp1500",
+        "rudycelekli"
+      ],
+      "llm_summary": "兼容多代理的技能库"
+    },
+    {
+      "owner": "mjmirza",
+      "name": "app-store-compliance",
+      "full_name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 9293,
+      "forks": 766,
+      "stars_today": 715,
+      "built_by": [
+        "google-labs-jules",
+        "rudycelekli",
+        "harpreetkbadhan",
+        "satanyakiv"
+      ],
+      "llm_summary": "应用商店合规与拒绝修复指南"
+    },
+    {
+      "owner": "Tracer-Cloud",
+      "name": "opensre",
+      "full_name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars": 16773,
+      "forks": 2276,
+      "stars_today": 309,
+      "built_by": [
+        "VaibhavUpreti",
+        "muddlebee",
+        "YauhenBichel",
+        "cursoragent",
+        "davincios"
+      ],
+      "llm_summary": "CI/CD可靠性开源代理"
+    },
+    {
+      "owner": "toeverything",
+      "name": "AFFiNE",
+      "full_name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 80462,
+      "forks": 6005,
+      "stars_today": 458,
+      "built_by": [
+        "darkskygit",
+        "EYHN",
+        "JimmFly",
+        "renovate",
+        "pengx17"
+      ],
+      "llm_summary": "新一代隐私优先知识库"
+    },
+    {
+      "owner": "XiaoYouChR",
+      "name": "Ghost-Downloader-3",
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 21318,
+      "forks": 1440,
+      "stars_today": 614,
+      "built_by": [
+        "i0ntempest",
+        "LittleNightSong",
+        "Alpha-Qian",
+        "github-actions"
+      ],
+      "llm_summary": "全能型下载工具集大成"
+    },
+    {
+      "owner": "zhouxiaoka",
+      "name": "autoclip",
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 18845,
+      "forks": 2692,
+      "stars_today": 557,
+      "built_by": [
+        "cursoragent",
+        "codex",
+        "YxYL6125",
+        "claude"
+      ],
+      "llm_summary": "本地AI视频剪辑工具"
+    }
+  ]
+}
