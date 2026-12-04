@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-04",
+  "total_repos": 10,
+  "repositories": [
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 338946,
+      "forks": 28606,
+      "stars_today": 743,
+      "built_by": [
+        "gabimoncha",
+        "claude",
+        "github-actions"
+      ]
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 90869,
+      "forks": 39475,
+      "stars_today": 47,
+      "built_by": [
+        "sipa",
+        "fanquake",
+        "achow101",
+        "laanwj",
+        "hebasto"
+      ]
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 16724,
+      "forks": 1150,
+      "stars_today": 222,
+      "built_by": [
+        "AbhinRustagi",
+        "ankit-thesys",
+        "i-subham23",
+        "claude",
+        "zahlekhan"
+      ]
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 20182,
+      "forks": 2903,
+      "stars_today": 291,
+      "built_by": [
+        "rkfshakti",
+        "devikaverma",
+        "claude",
+        "rohitprasad15",
+        "Ayushdevo"
+      ]
+    },
+    {
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars": 21200,
+      "forks": 1710,
+      "stars_today": 58,
+      "built_by": [
+        "Camilotk",
+        "mateusrovedaa",
+        "alissongdev",
+        "matheusfelipeog",
+        "jeffque"
+      ]
+    },
+    {
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 2879,
+      "forks": 309,
+      "stars_today": 134,
+      "built_by": [
+        "weblate",
+        "seriaTvT",
+        "yoshi3jp",
+        "snowwolf725"
+      ]
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31092,
+      "forks": 2520,
+      "stars_today": 102,
+      "built_by": [
+        "varonix0",
+        "akhilmhdh",
+        "scott-ray-wilson",
+        "maidul98",
+        "sheensantoscapadngan"
+      ]
+    },
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21518,
+      "forks": 2583,
+      "stars_today": 279,
+      "built_by": [
+        "cursoragent",
+        "ericzakariasson",
+        "minupalaniappan",
+        "djiang-jq",
+        "poteto"
+      ]
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60446,
+      "forks": 4861,
+      "stars_today": 156,
+      "built_by": [
+        "Lightning00Blade",
+        "yulunz",
+        "dependabot",
+        "browser-automation-bot",
+        "OrKoN"
+      ]
+    },
+    {
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "full_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 124736,
+      "forks": 23849,
+      "stars_today": 212,
+      "built_by": [
+        "luohy15",
+        "Yijia-Xiao",
+        "claude",
+        "EdwardoSunny",
+        "CadeYu"
+      ]
+    }
+  ]
+}
