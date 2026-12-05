@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "total_repos": 11,
+  "repositories": [
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339714,
+      "forks": 28732,
+      "stars_today": 694,
+      "built_by": [
+        "gabimoncha",
+        "claude",
+        "github-actions"
+      ],
+      "llm_summary": "实用工程技能脚本集合"
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91091,
+      "forks": 39543,
+      "stars_today": 49,
+      "built_by": [
+        "laanwj",
+        "fanquake",
+        "hebasto",
+        "sipa",
+        "achow101"
+      ],
+      "llm_summary": "比特币官方核心代码库"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 17379,
+      "forks": 1208,
+      "stars_today": 231,
+      "built_by": [
+        "AbhinRustagi",
+        "claude",
+        "zahlekhan",
+        "ankit-thesys",
+        "i-subham23"
+      ],
+      "llm_summary": "生成式UI开放标准规范"
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 20496,
+      "forks": 2964,
+      "stars_today": 297,
+      "built_by": [
+        "claude",
+        "devikaverma",
+        "Ayushdevo",
+        "rkfshakti",
+        "rohitprasad15"
+      ],
+      "llm_summary": "开放型Python工作处理器"
+    },
+    {
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars": 21346,
+      "forks": 1747,
+      "stars_today": 59,
+      "built_by": [
+        "matheusfelipeog",
+        "alissongdev",
+        "mateusrovedaa",
+        "Camilotk",
+        "jeffque"
+      ],
+      "llm_summary": "计算机科学自学教育路径"
+    },
+    {
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 3159,
+      "forks": 370,
+      "stars_today": 135,
+      "built_by": [
+        "yoshi3jp",
+        "seriaTvT",
+        "weblate",
+        "snowwolf725"
+      ],
+      "llm_summary": "轻量级Android/Linux容器运行时"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7281,
+      "forks": 1466,
+      "stars_today": 28,
+      "built_by": [
+        "claude",
+        "ChazyTheBest",
+        "PurpleCHOIms",
+        "NetVar1337",
+        "dependabot"
+      ],
+      "llm_summary": "自动化红队渗透代理工具"
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31458,
+      "forks": 2581,
+      "stars_today": 66,
+      "built_by": [
+        "varonix0",
+        "sheensantoscapadngan",
+        "maidul98",
+        "scott-ray-wilson",
+        "akhilmhdh"
+      ],
+      "llm_summary": "开源密钥与AI代理安全平台"
+    },
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21708,
+      "forks": 2640,
+      "stars_today": 279,
+      "built_by": [
+        "djiang-jq",
+        "minupalaniappan",
+        "cursoragent",
+        "poteto",
+        "ericzakariasson"
+      ],
+      "llm_summary": "Cursor插件规范与官方插件"
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60680,
+      "forks": 4920,
+      "stars_today": 158,
+      "built_by": [
+        "Lightning00Blade",
+        "OrKoN",
+        "yulunz",
+        "browser-automation-bot",
+        "dependabot"
+      ],
+      "llm_summary": "面向AI编码的Chrome调试工具"
+    },
+    {
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "full_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 125250,
+      "forks": 23941,
+      "stars_today": 215,
+      "built_by": [
+        "Yijia-Xiao",
+        "claude",
+        "CadeYu",
+        "luohy15",
+        "EdwardoSunny"
+      ],
+      "llm_summary": "AI驱动的金融交易代理研究"
+    }
+  ]
+}
