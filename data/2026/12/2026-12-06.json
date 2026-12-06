@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-06",
+  "total_repos": 14,
+  "repositories": [
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32073,
+      "forks": 2729,
+      "stars_today": 499,
+      "built_by": [
+        "varonix0",
+        "akhilmhdh",
+        "scott-ray-wilson",
+        "sheensantoscapadngan",
+        "maidul98"
+      ],
+      "llm_summary": "开源平台，全方位保护密钥与AI代理安全"
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24529,
+      "forks": 2361,
+      "stars_today": 81,
+      "built_by": [
+        "LXD-8",
+        "cfbraun",
+        "claude",
+        "github-actions"
+      ],
+      "llm_summary": "Apple Silicon上的LLM推理服务，支持连续批处理"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81293,
+      "forks": 7679,
+      "stars_today": 181,
+      "built_by": [
+        "NilayYadav",
+        "pre-commit-ci",
+        "danielhanchen",
+        "rolandtannous",
+        "shimmyshimmer"
+      ],
+      "llm_summary": "本地界面运行训练多种LLM和扩散模型"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340623,
+      "forks": 28906,
+      "stars_today": 1125,
+      "built_by": [
+        "gabimoncha",
+        "github-actions",
+        "claude"
+      ],
+      "llm_summary": "真实工程师必备技能集合，源自.agents目录"
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91343,
+      "forks": 39665,
+      "stars_today": 307,
+      "built_by": [
+        "sipa",
+        "fanquake",
+        "hebasto",
+        "achow101",
+        "laanwj"
+      ],
+      "llm_summary": "比特币核心的官方集成与暂存树"
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52191,
+      "forks": 6045,
+      "stars_today": 804,
+      "built_by": [
+        "LaurentZuijdwijk",
+        "j-luwierski",
+        "Vop3p",
+        "havok2-htwo"
+      ],
+      "llm_summary": "一键安装，在任何硬件上运行大型AI模型"
+    },
+    {
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137701,
+      "forks": 26686,
+      "stars_today": 173,
+      "built_by": [
+        "CISC",
+        "slaren",
+        "ggerganov",
+        "JohannesGaessler",
+        "ngxson"
+      ],
+      "llm_summary": "C/C++实现的轻量级LLM推理框架"
+    },
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21948,
+      "forks": 2763,
+      "stars_today": 274,
+      "built_by": [
+        "cursoragent",
+        "minupalaniappan",
+        "ericzakariasson",
+        "poteto",
+        "djiang-jq"
+      ],
+      "llm_summary": "Cursor编辑器插件规范与官方插件集合"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18395,
+      "forks": 1347,
+      "stars_today": 964,
+      "built_by": [
+        "zahlekhan",
+        "ankit-thesys",
+        "claude",
+        "AbhinRustagi",
+        "i-subham23"
+      ],
+      "llm_summary": "生成式UI的开放标准与规范"
+    },
+    {
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77424,
+      "forks": 12101,
+      "stars_today": 397,
+      "built_by": [
+        "Tanishq-1",
+        "dependabot",
+        "claude",
+        "cursoragent"
+      ],
+      "llm_summary": "免费使用多种AI工具，支持多平台与大量token"
+    },
+    {
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2428,
+      "forks": 308,
+      "stars_today": 14,
+      "built_by": [
+        "dwong-figma",
+        "mwilliams-figma",
+        "amuttur-figma",
+        "claude",
+        "ebentley-figma"
+      ],
+      "llm_summary": "Figma MCP服务器使用指南"
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61053,
+      "forks": 5049,
+      "stars_today": 345,
+      "built_by": [
+        "Lightning00Blade",
+        "yulunz",
+        "browser-automation-bot",
+        "OrKoN",
+        "dependabot"
+      ],
+      "llm_summary": "面向AI编码代理的Chrome开发者工具"
+    },
+    {
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "stars": 135021,
+      "forks": 14842,
+      "stars_today": 1600,
+      "built_by": [
+        "doanbactam",
+        "omeraplak",
+        "LeeDoYup",
+        "claude",
+        "necatiozmen"
+      ],
+      "llm_summary": "品牌设计系统集合，助力AI生成匹配UI"
+    },
+    {
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3312,
+      "forks": 7363,
+      "stars_today": 167,
+      "built_by": [
+        "ivanmercedes",
+        "opastorello",
+        "dependabot",
+        "claude"
+      ],
+      "llm_summary": "可自托管的WhatsApp CRM模板，支持无代码自动化"
+    }
+  ]
+}
