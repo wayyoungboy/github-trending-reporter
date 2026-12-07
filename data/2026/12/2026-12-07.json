@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-07",
+  "total_repos": 12,
+  "repositories": [
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 54537,
+      "forks": 6291,
+      "stars_today": 1170,
+      "built_by": [
+        "havok2-htwo",
+        "Vop3p",
+        "LaurentZuijdwijk",
+        "j-luwierski"
+      ],
+      "llm_summary": "一键安装，让任何硬件运行大模型"
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91808,
+      "forks": 39745,
+      "stars_today": 276,
+      "built_by": [
+        "sipa",
+        "achow101",
+        "fanquake",
+        "hebasto",
+        "laanwj"
+      ],
+      "llm_summary": "比特币官方核心客户端"
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 21543,
+      "forks": 3169,
+      "stars_today": 427,
+      "built_by": [
+        "claude",
+        "rohitprasad15",
+        "Ayushdevo",
+        "devikaverma",
+        "rkfshakti"
+      ],
+      "llm_summary": "开放工作者平台"
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24818,
+      "forks": 2454,
+      "stars_today": 306,
+      "built_by": [
+        "github-actions",
+        "cfbraun",
+        "LXD-8",
+        "claude"
+      ],
+      "llm_summary": "Apple Silicon的LLM推理服务器"
+    },
+    {
+      "owner": "jesdga95",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3553,
+      "forks": 658,
+      "stars_today": 304,
+      "built_by": [
+        "giveen",
+        "xyehya",
+        "florian862-art",
+        "claude"
+      ],
+      "llm_summary": "NVIDIA Blackwell优化推理引擎"
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32695,
+      "forks": 2827,
+      "stars_today": 702,
+      "built_by": [
+        "akhilmhdh",
+        "maidul98",
+        "sheensantoscapadngan",
+        "scott-ray-wilson",
+        "varonix0"
+      ],
+      "llm_summary": "开源密钥与AI代理安全平台"
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61439,
+      "forks": 5121,
+      "stars_today": 405,
+      "built_by": [
+        "Lightning00Blade",
+        "browser-automation-bot",
+        "OrKoN",
+        "yulunz",
+        "dependabot"
+      ],
+      "llm_summary": "编码代理的Chrome开发者工具"
+    },
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7554,
+      "forks": 674,
+      "stars_today": 2723,
+      "built_by": [
+        "cursoragent",
+        "claude"
+      ],
+      "llm_summary": "将想法设计为代理架构的工作区"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81766,
+      "forks": 7764,
+      "stars_today": 476,
+      "built_by": [
+        "NilayYadav",
+        "rolandtannous",
+        "danielhanchen",
+        "pre-commit-ci",
+        "shimmyshimmer"
+      ],
+      "llm_summary": "本地LLM和扩散模型训练UI"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19572,
+      "forks": 1471,
+      "stars_today": 1056,
+      "built_by": [
+        "claude",
+        "i-subham23",
+        "ankit-thesys",
+        "zahlekhan",
+        "AbhinRustagi"
+      ],
+      "llm_summary": "生成式UI开放标准"
+    },
+    {
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3658,
+      "forks": 7505,
+      "stars_today": 357,
+      "built_by": [
+        "dependabot",
+        "opastorello",
+        "claude",
+        "ivanmercedes"
+      ],
+      "llm_summary": "WhatsApp自托管CRM解决方案"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7970,
+      "forks": 1604,
+      "stars_today": 73,
+      "built_by": [
+        "ChazyTheBest",
+        "NetVar1337",
+        "claude",
+        "PurpleCHOIms",
+        "dependabot"
+      ],
+      "llm_summary": "红队自主黑客代理工具"
+    }
+  ]
+}
