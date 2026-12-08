@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-08",
+  "total_repos": 16,
+  "repositories": [
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 9412,
+      "forks": 883,
+      "stars_today": 1293,
+      "built_by": [
+        "claude",
+        "cursoragent"
+      ],
+      "llm_summary": "将想法设计为ICM工作空间架构"
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 56999,
+      "forks": 6600,
+      "stars_today": 2852,
+      "built_by": [
+        "Vop3p",
+        "j-luwierski",
+        "havok2-htwo",
+        "LaurentZuijdwijk"
+      ],
+      "llm_summary": "一键安装大模型于各类消费硬件"
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92163,
+      "forks": 39889,
+      "stars_today": 573,
+      "built_by": [
+        "achow101",
+        "sipa",
+        "fanquake",
+        "hebasto",
+        "laanwj"
+      ],
+      "llm_summary": "比特币核心官方集成暂存库"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21047,
+      "forks": 1649,
+      "stars_today": 1306,
+      "built_by": [
+        "claude",
+        "ankit-thesys",
+        "zahlekhan",
+        "i-subham23",
+        "AbhinRustagi"
+      ],
+      "llm_summary": "生成式UI开放标准规范"
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33242,
+      "forks": 2946,
+      "stars_today": 582,
+      "built_by": [
+        "varonix0",
+        "sheensantoscapadngan",
+        "maidul98",
+        "akhilmhdh",
+        "scott-ray-wilson"
+      ],
+      "llm_summary": "开源密钥与AI代理安全平台"
+    },
+    {
+      "owner": "jesdga95",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4286,
+      "forks": 824,
+      "stars_today": 523,
+      "built_by": [
+        "claude",
+        "florian862-art",
+        "giveen",
+        "xyehya"
+      ],
+      "llm_summary": "NVIDIA Blackwell优化本地推理引擎"
+    },
+    {
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 12263,
+      "forks": 1010,
+      "stars_today": 1026,
+      "built_by": [
+        "github-actions",
+        "claude",
+        "anerli",
+        "thrgreenwald",
+        "ambikeesshh"
+      ],
+      "llm_summary": "分布式模型推理引擎，适配各类硬件"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82303,
+      "forks": 7909,
+      "stars_today": 483,
+      "built_by": [
+        "NilayYadav",
+        "shimmyshimmer",
+        "pre-commit-ci",
+        "danielhanchen",
+        "rolandtannous"
+      ],
+      "llm_summary": "本地UI运行训练多种模型"
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25085,
+      "forks": 2581,
+      "stars_today": 305,
+      "built_by": [
+        "claude",
+        "github-actions",
+        "cfbraun",
+        "LXD-8"
+      ],
+      "llm_summary": "Apple Silicon的LLM推理服务器"
+    },
+    {
+      "owner": "lukasz-madon",
+      "name": "awesome-remote-job",
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+      "language": "Unknown",
+      "stars": 54834,
+      "forks": 5322,
+      "stars_today": 1780,
+      "built_by": [
+        "RichardLitt",
+        "scottconnerly",
+        "waldyrious",
+        "eahefnawy"
+      ],
+      "llm_summary": "精选远程工作与资源列表"
+    },
+    {
+      "owner": "flectar",
+      "name": "mail",
+      "full_name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars": 3365,
+      "forks": 299,
+      "stars_today": 270,
+      "built_by": [
+        "MoeShinX",
+        "iamdarkle",
+        "nickalie",
+        "springmin",
+        "weblate"
+      ],
+      "llm_summary": "极速原生性能邮件客户端"
+    },
+    {
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32472,
+      "forks": 3241,
+      "stars_today": 124,
+      "built_by": [
+        "claude",
+        "Astro-Han",
+        "Benjamin-eecs",
+        "huanghe"
+      ],
+      "llm_summary": "网站转CLI，AI代理自动化工具"
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61932,
+      "forks": 5233,
+      "stars_today": 432,
+      "built_by": [
+        "yulunz",
+        "dependabot",
+        "Lightning00Blade",
+        "browser-automation-bot",
+        "OrKoN"
+      ],
+      "llm_summary": "编码代理专用Chrome开发者工具"
+    },
+    {
+      "owner": "avelino",
+      "name": "awesome-go",
+      "full_name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "stars": 198353,
+      "forks": 13904,
+      "stars_today": 219,
+      "built_by": [
+        "kirillDanshin",
+        "dmitshur",
+        "mholt",
+        "kazhuravlev"
+      ],
+      "llm_summary": "精选Go框架库软件列表"
+    },
+    {
+      "owner": "tt-a1i",
+      "name": "archify",
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 105963,
+      "forks": 7323,
+      "stars_today": 712,
+      "built_by": [
+        "claude",
+        "sunsunsun-java",
+        "devin-ai-integration",
+        "outlier27-cell"
+      ],
+      "llm_summary": "想法转交互式图表与诊断工具"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 8809,
+      "forks": 1776,
+      "stars_today": 684,
+      "built_by": [
+        "claude",
+        "NetVar1337",
+        "dependabot",
+        "ChazyTheBest",
+        "PurpleCHOIms"
+      ],
+      "llm_summary": "红队自主黑客代理工具"
+    }
+  ]
+}
