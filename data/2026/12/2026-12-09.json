@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-09",
+  "total_repos": 21,
+  "repositories": [
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 62468,
+      "forks": 5270,
+      "stars_today": 398,
+      "built_by": [
+        "yulunz",
+        "OrKoN",
+        "browser-automation-bot",
+        "dependabot",
+        "Lightning00Blade"
+      ]
+    },
+    {
+      "owner": "helm",
+      "name": "helm",
+      "full_name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30801,
+      "forks": 7995,
+      "stars_today": 23,
+      "built_by": [
+        "gjenkins8",
+        "mattfarina",
+        "dependabot",
+        "technosophos",
+        "adamreese"
+      ]
+    },
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 10291,
+      "forks": 985,
+      "stars_today": 1709,
+      "built_by": [
+        "claude",
+        "cursoragent"
+      ]
+    },
+    {
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars": 83570,
+      "forks": 9872,
+      "stars_today": 129,
+      "built_by": [
+        "claude",
+        "proffesor-for-testing",
+        "rudycelekli"
+      ]
+    },
+    {
+      "owner": "prettier",
+      "name": "prettier",
+      "full_name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "stars": 52786,
+      "forks": 5122,
+      "stars_today": 19,
+      "built_by": [
+        "vjeux",
+        "renovate",
+        "sosukesuzuki",
+        "fisker",
+        "dependabot"
+      ]
+    },
+    {
+      "owner": "fluxcd",
+      "name": "flux2",
+      "full_name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "stars": 8773,
+      "forks": 868,
+      "stars_today": 13,
+      "built_by": [
+        "matheuscscp",
+        "fluxcdbot",
+        "stefanprodan",
+        "dependabot",
+        "hiddeco"
+      ]
+    },
+    {
+      "owner": "rohitg00",
+      "name": "ai-engineering-from-scratch",
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "stars": 82651,
+      "forks": 14918,
+      "stars_today": 219,
+      "built_by": [
+        "github-actions",
+        "claude",
+        "jkhandebharad",
+        "abhinav-m22"
+      ]
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21824,
+      "forks": 1708,
+      "stars_today": 1187,
+      "built_by": [
+        "zahlekhan",
+        "AbhinRustagi",
+        "claude",
+        "i-subham23",
+        "ankit-thesys"
+      ]
+    },
+    {
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79176,
+      "forks": 26181,
+      "stars_today": 18,
+      "built_by": [
+        "martijnvg",
+        "elasticsearchmachine",
+        "nik9000",
+        "s1monw",
+        "kimchy"
+      ]
+    },
+    {
+      "owner": "nodejs",
+      "name": "node",
+      "full_name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "stars": 123790,
+      "forks": 37999,
+      "stars_today": 45,
+      "built_by": [
+        "Trott",
+        "isaacs",
+        "bnoordhuis",
+        "addaleax",
+        "ry"
+      ]
+    },
+    {
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 13786,
+      "forks": 1162,
+      "stars_today": 1409,
+      "built_by": [
+        "anerli",
+        "ambikeesshh",
+        "github-actions",
+        "claude",
+        "thrgreenwald"
+      ]
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 9406,
+      "forks": 1852,
+      "stars_today": 714,
+      "built_by": [
+        "PurpleCHOIms",
+        "NetVar1337",
+        "claude",
+        "dependabot",
+        "ChazyTheBest"
+      ]
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82643,
+      "forks": 7953,
+      "stars_today": 465,
+      "built_by": [
+        "shimmyshimmer",
+        "rolandtannous",
+        "pre-commit-ci",
+        "NilayYadav",
+        "danielhanchen"
+      ]
+    },
+    {
+      "owner": "rancher",
+      "name": "rancher",
+      "full_name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars": 26273,
+      "forks": 3278,
+      "stars_today": 14,
+      "built_by": [
+        "ibuildthecloud",
+        "kinarashah",
+        "dramich",
+        "jakefhyde",
+        "jiaqiluo"
+      ]
+    },
+    {
+      "owner": "goharbor",
+      "name": "harbor",
+      "full_name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "stars": 30127,
+      "forks": 5510,
+      "stars_today": 24,
+      "built_by": [
+        "reasonerjt",
+        "ywk253100",
+        "wy65701436",
+        "steven-zou",
+        "wknet123"
+      ]
+    },
+    {
+      "owner": "zeux",
+      "name": "meshoptimizer",
+      "full_name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "stars": 9379,
+      "forks": 828,
+      "stars_today": 27,
+      "built_by": [
+        "corporateshark",
+        "mosra",
+        "l0calh05t",
+        "dtrebilco"
+      ]
+    },
+    {
+      "owner": "jesdga95",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4793,
+      "forks": 943,
+      "stars_today": 618,
+      "built_by": [
+        "xyehya",
+        "claude",
+        "giveen",
+        "florian862-art"
+      ]
+    },
+    {
+      "owner": "prometheus",
+      "name": "prometheus",
+      "full_name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68480,
+      "forks": 11159,
+      "stars_today": 43,
+      "built_by": [
+        "bboreham",
+        "beorn7",
+        "dependabot",
+        "fabxc",
+        "juliusv"
+      ]
+    },
+    {
+      "owner": "grafana",
+      "name": "loki",
+      "full_name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "stars": 29598,
+      "forks": 4270,
+      "stars_today": 29,
+      "built_by": [
+        "renovate",
+        "cyriltovena",
+        "JStickler",
+        "chaudum",
+        "renovate-sh-app"
+      ]
+    },
+    {
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32944,
+      "forks": 3305,
+      "stars_today": 575,
+      "built_by": [
+        "Astro-Han",
+        "claude",
+        "Benjamin-eecs",
+        "huanghe"
+      ]
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 22351,
+      "forks": 3302,
+      "stars_today": 247,
+      "built_by": [
+        "devikaverma",
+        "rkfshakti",
+        "claude",
+        "Ayushdevo",
+        "rohitprasad15"
+      ]
+    }
+  ]
+}
