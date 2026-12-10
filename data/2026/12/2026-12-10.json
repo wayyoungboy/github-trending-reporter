@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-10",
+  "total_repos": 12,
+  "repositories": [
+    {
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 21128,
+      "forks": 1983,
+      "stars_today": 845,
+      "built_by": [
+        "multica-agent",
+        "claude",
+        "RockChinQ",
+        "dadachann",
+        "huanghuoguoguo"
+      ],
+      "llm_summary": "多平台AI机器人开发框架，集成多种AI服务"
+    },
+    {
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 15722,
+      "forks": 1301,
+      "stars_today": 1750,
+      "built_by": [
+        "claude",
+        "github-actions",
+        "ambikeesshh",
+        "anerli",
+        "thrgreenwald"
+      ],
+      "llm_summary": "分布式推理引擎，让大模型在普通设备运行"
+    },
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 35654,
+      "forks": 2448,
+      "stars_today": 438,
+      "built_by": [
+        "claude",
+        "ipedro",
+        "github-actions",
+        "ousamabenyounes"
+      ],
+      "llm_summary": "优化AI编码上下文，减少冗余信息99%"
+    },
+    {
+      "owner": "forcedotcom",
+      "name": "sf-skills",
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1236,
+      "forks": 423,
+      "stars_today": 4,
+      "built_by": [
+        "hsinghbisht-sfdc",
+        "actions-user",
+        "k-j-kim",
+        "gbockus-sf",
+        "svc-idee-bot"
+      ],
+      "llm_summary": "Salesforce官方AI应用开发技能集合"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 269879,
+      "forks": 61625,
+      "stars_today": 376,
+      "built_by": [
+        "teknium1",
+        "OutThisLife",
+        "kshitijk4poor",
+        "BearHuddleston",
+        "c2h5oh"
+      ],
+      "llm_summary": "随需求增长的智能代理框架"
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 69051,
+      "forks": 8303,
+      "stars_today": 2236,
+      "built_by": [
+        "claude",
+        "r266-tech",
+        "nicoloboschi",
+        "benfrank241",
+        "cdbartholomew"
+      ],
+      "llm_summary": "AI代理的自学习记忆系统"
+    },
+    {
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": 10513,
+      "forks": 956,
+      "stars_today": 1193,
+      "built_by": [
+        "github-actions"
+      ],
+      "llm_summary": "AI副业赚钱实战指南与方法"
+    },
+    {
+      "owner": "zed-industries",
+      "name": "gpui",
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 4017,
+      "forks": 98,
+      "stars_today": 918,
+      "built_by": [
+        "SomeoneToIgnore",
+        "reflectronic",
+        "Anthony-Eid",
+        "ConradIrwin",
+        "Veykril"
+      ],
+      "llm_summary": "GPU加速的开源UI框架，高性能渲染"
+    },
+    {
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 91986,
+      "forks": 14410,
+      "stars_today": 104,
+      "built_by": [
+        "claude",
+        "devin-ai-integration",
+        "SebastienMelki",
+        "cursoragent"
+      ],
+      "llm_summary": "全球实时情报监控与风险分析平台"
+    },
+    {
+      "owner": "MiniMax-AI",
+      "name": "minimax-code",
+      "full_name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 2796,
+      "forks": 350,
+      "stars_today": 200,
+      "built_by": [
+        "zephyr-fallow",
+        "yujiachen-y",
+        "SaladDay",
+        "hetaoBackend",
+        "1anZhang"
+      ],
+      "llm_summary": "低成本高效率的智能代码生成服务"
+    },
+    {
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79339,
+      "forks": 26191,
+      "stars_today": 233,
+      "built_by": [
+        "martijnvg",
+        "elasticsearchmachine",
+        "kimchy",
+        "s1monw",
+        "nik9000"
+      ],
+      "llm_summary": "企业级分布式搜索引擎，强大全文检索"
+    },
+    {
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 6835,
+      "forks": 988,
+      "stars_today": 1094,
+      "built_by": [
+        "claude",
+        "dorengstearns",
+        "dependabot",
+        "Kizerfluid"
+      ],
+      "llm_summary": "本地全功能AI工作台，无需云端部署"
+    }
+  ]
+}
