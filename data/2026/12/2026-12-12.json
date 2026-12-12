@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-12",
+  "total_repos": 12,
+  "repositories": [
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37425,
+      "forks": 2516,
+      "stars_today": 1273,
+      "built_by": [
+        "github-actions",
+        "claude",
+        "ousamabenyounes",
+        "ipedro"
+      ],
+      "llm_summary": "精简AI编程上下文，提升效率99%"
+    },
+    {
+      "owner": "zed-industries",
+      "name": "gpui",
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 5711,
+      "forks": 341,
+      "stars_today": 648,
+      "built_by": [
+        "ConradIrwin",
+        "Veykril",
+        "reflectronic",
+        "SomeoneToIgnore",
+        "Anthony-Eid"
+      ],
+      "llm_summary": "GPU加速的Rust UI框架，性能卓越"
+    },
+    {
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23546,
+      "forks": 2306,
+      "stars_today": 926,
+      "built_by": [
+        "claude",
+        "RockChinQ",
+        "dadachann",
+        "multica-agent",
+        "huanghuoguoguo"
+      ],
+      "llm_summary": "多平台AI代理，集成各类AI模型"
+    },
+    {
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 38569,
+      "forks": 13954,
+      "stars_today": 1501,
+      "built_by": [
+        "Coff0xc",
+        "claude",
+        "neouks",
+        "Autumn-27"
+      ],
+      "llm_summary": "AI自主渗透测试，安全可靠"
+    },
+    {
+      "owner": "PathOfBuildingCommunity",
+      "name": "PathOfBuilding-PoE2",
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2143,
+      "forks": 670,
+      "stars_today": 108,
+      "built_by": [
+        "Blitz54",
+        "Wires77",
+        "github-actions",
+        "ppoelzl",
+        "LocalIdentity"
+      ],
+      "llm_summary": "游戏构建辅助工具，优化角色配置"
+    },
+    {
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 85865,
+      "forks": 5981,
+      "stars_today": 1418,
+      "built_by": [
+        "kennysarnoski-jarvis",
+        "literally-dan",
+        "CooperSheroy"
+      ],
+      "llm_summary": "多阶段安全审计，智能验证结果"
+    },
+    {
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93231,
+      "forks": 14668,
+      "stars_today": 608,
+      "built_by": [
+        "devin-ai-integration",
+        "claude",
+        "SebastienMelki",
+        "cursoragent"
+      ],
+      "llm_summary": "全球实时情报监控，全面掌握动态"
+    },
+    {
+      "owner": "CopilotKit",
+      "name": "OpenBot",
+      "full_name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 15333,
+      "forks": 1979,
+      "stars_today": 223,
+      "built_by": [
+        "claude",
+        "guidovizoso",
+        "kevin9327",
+        "davidmckayv",
+        "github-actions"
+      ],
+      "llm_summary": "开源AI机器人，可定制且生产就绪"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 270861,
+      "forks": 61918,
+      "stars_today": 336,
+      "built_by": [
+        "teknium1",
+        "kshitijk4poor",
+        "BearHuddleston",
+        "OutThisLife",
+        "c2h5oh"
+      ],
+      "llm_summary": "成长型AI代理，随需求进化"
+    },
+    {
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 209990,
+      "forks": 12327,
+      "stars_today": 1110,
+      "built_by": [
+        "Lakshya77089",
+        "claude",
+        "ousamabenyounes",
+        "dhedhialy"
+      ],
+      "llm_summary": "AI智能编程，减少不必要代码"
+    },
+    {
+      "owner": "weave-os",
+      "name": "router",
+      "full_name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 6150,
+      "forks": 315,
+      "stars_today": 293,
+      "built_by": [
+        "weave-router",
+        "claude",
+        "aminsamir45",
+        "devin-ai-integration",
+        "steventohme"
+      ],
+      "llm_summary": "智能模型路由，降低成本70%"
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 9103,
+      "forks": 950,
+      "stars_today": 1638,
+      "built_by": [
+        "wym572",
+        "rangerTao",
+        "dclindev"
+      ],
+      "llm_summary": "跨平台成人内容聚合客户端"
+    }
+  ]
+}
