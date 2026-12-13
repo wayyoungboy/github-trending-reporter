@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-13",
+  "total_repos": 12,
+  "repositories": [
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 38343,
+      "forks": 2745,
+      "stars_today": 1274,
+      "built_by": [
+        "claude",
+        "ousamabenyounes",
+        "github-actions",
+        "ipedro"
+      ],
+      "llm_summary": "排除工具输出，减少上下文99%字节"
+    },
+    {
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 211137,
+      "forks": 12611,
+      "stars_today": 1109,
+      "built_by": [
+        "claude",
+        "Lakshya77089",
+        "ousamabenyounes",
+        "dhedhialy"
+      ],
+      "llm_summary": "AI代理模拟懒散高级开发者思维"
+    },
+    {
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86580,
+      "forks": 6243,
+      "stars_today": 1416,
+      "built_by": [
+        "CooperSheroy",
+        "literally-dan",
+        "kennysarnoski-jarvis"
+      ],
+      "llm_summary": "多阶段安全审计，机器可读验证结果"
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 10494,
+      "forks": 1302,
+      "stars_today": 1618,
+      "built_by": [
+        "1395490241lhj-code",
+        "claude",
+        "wym572",
+        "rangerTao"
+      ],
+      "llm_summary": "跨平台成人内容聚合客户端"
+    },
+    {
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93776,
+      "forks": 14828,
+      "stars_today": 607,
+      "built_by": [
+        "claude",
+        "cursoragent",
+        "SebastienMelki",
+        "devin-ai-integration"
+      ],
+      "llm_summary": "实时全球情报与风险监控仪表板"
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53092,
+      "forks": 6286,
+      "stars_today": 78,
+      "built_by": [
+        "keygraphVarun",
+        "ajmallesh",
+        "george-keygraph",
+        "claude",
+        "ezl-keygraph"
+      ],
+      "llm_summary": "AI驱动的Web应用渗透测试工具"
+    },
+    {
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 39964,
+      "forks": 2625,
+      "stars_today": 193,
+      "built_by": [
+        "claude",
+        "dependabot",
+        "three-foxes-in-a-trenchcoat",
+        "github-actions"
+      ],
+      "llm_summary": "一键检测硬件兼容的AI模型"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271345,
+      "forks": 62215,
+      "stars_today": 342,
+      "built_by": [
+        "teknium1",
+        "kshitijk4poor",
+        "OutThisLife",
+        "BearHuddleston",
+        "c2h5oh"
+      ],
+      "llm_summary": "与用户共同成长的AI代理"
+    },
+    {
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 48889,
+      "forks": 8087,
+      "stars_today": 65,
+      "built_by": [
+        "CharlesJ-ABu",
+        "Luciferbobo",
+        "AnMakc",
+        "randyy179"
+      ],
+      "llm_summary": "金融市场语言基础模型"
+    },
+    {
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "full_name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10143,
+      "forks": 1791,
+      "stars_today": 203,
+      "built_by": [
+        "github-actions",
+        "claude",
+        "praisonai-triage-agent"
+      ],
+      "llm_summary": "完全离线运行的私有AI代理框架"
+    },
+    {
+      "owner": "antoniaci",
+      "name": "blackbird",
+      "full_name": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars": 10546,
+      "forks": 1549,
+      "stars_today": 61,
+      "built_by": [
+        "tr33n",
+        "yutodadil",
+        "Pandede",
+        "Sushant-69x"
+      ],
+      "llm_summary": "社交网络账户搜索OSINT工具"
+    },
+    {
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 3797,
+      "forks": 412,
+      "stars_today": 169,
+      "built_by": [
+        "jleroy",
+        "dependabot",
+        "csr4422",
+        "Gumbraise"
+      ],
+      "llm_summary": "轻量级自托管客户支持台"
+    }
+  ]
+}
