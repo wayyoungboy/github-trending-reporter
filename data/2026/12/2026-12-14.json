@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-14",
+  "total_repos": 13,
+  "repositories": [
+    {
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 102588,
+      "forks": 9733,
+      "stars_today": 2731,
+      "built_by": [
+        "miguel-heygen",
+        "vanceingalls",
+        "jrusso1020",
+        "ukimsanov",
+        "claude"
+      ]
+    },
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 39855,
+      "forks": 2825,
+      "stars_today": 1524,
+      "built_by": [
+        "ipedro",
+        "github-actions",
+        "ousamabenyounes",
+        "claude"
+      ]
+    },
+    {
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 4591,
+      "forks": 607,
+      "stars_today": 773,
+      "built_by": [
+        "jleroy",
+        "Gumbraise",
+        "dependabot",
+        "csr4422"
+      ]
+    },
+    {
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 12257,
+      "forks": 2419,
+      "stars_today": 87,
+      "built_by": [
+        "codex",
+        "kacpherek",
+        "rdbtCVS",
+        "ludovic111",
+        "claude"
+      ]
+    },
+    {
+      "owner": "openai",
+      "name": "skills",
+      "full_name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars": 29629,
+      "forks": 2133,
+      "stars_today": 99,
+      "built_by": [
+        "dkundel-openai",
+        "gverma-openai",
+        "quuu",
+        "vb-openai",
+        "ae-openai"
+      ]
+    },
+    {
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 79606,
+      "forks": 12359,
+      "stars_today": 500,
+      "built_by": [
+        "dependabot",
+        "Tanishq-1",
+        "claude",
+        "cursoragent"
+      ]
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 13929,
+      "forks": 1800,
+      "stars_today": 3388,
+      "built_by": [
+        "rangerTao",
+        "wym572",
+        "1395490241lhj-code",
+        "claude"
+      ]
+    },
+    {
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40525,
+      "forks": 2840,
+      "stars_today": 553,
+      "built_by": [
+        "github-actions",
+        "dependabot",
+        "claude",
+        "three-foxes-in-a-trenchcoat"
+      ]
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53765,
+      "forks": 6533,
+      "stars_today": 672,
+      "built_by": [
+        "ajmallesh",
+        "ezl-keygraph",
+        "george-keygraph",
+        "claude",
+        "keygraphVarun"
+      ]
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271985,
+      "forks": 62524,
+      "stars_today": 676,
+      "built_by": [
+        "teknium1",
+        "c2h5oh",
+        "BearHuddleston",
+        "OutThisLife",
+        "kshitijk4poor"
+      ]
+    },
+    {
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "full_name": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars": 42473,
+      "forks": 5091,
+      "stars_today": 40,
+      "built_by": [
+        "sledgehammer999",
+        "zeule",
+        "Chocobo1",
+        "Piccirello",
+        "glassez"
+      ]
+    },
+    {
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "full_name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars": 77928,
+      "forks": 13152,
+      "stars_today": 70,
+      "built_by": [
+        "logankilpatrick",
+        "ted-at-openai",
+        "kkahadze-oai",
+        "simonpfish",
+        "colin-openai"
+      ]
+    },
+    {
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "full_name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars": 157457,
+      "forks": 14427,
+      "stars_today": 165,
+      "built_by": [
+        "npes87184",
+        "yume-chan",
+        "DavidEide",
+        "rom1v",
+        "brunoais"
+      ]
+    }
+  ]
+}
