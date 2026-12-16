@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-16",
+  "total_repos": 11,
+  "repositories": [
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 17074,
+      "forks": 3026,
+      "stars_today": 1685,
+      "built_by": [
+        "claude",
+        "dependabot",
+        "PurpleCHOIms",
+        "ChazyTheBest",
+        "NetVar1337"
+      ],
+      "llm_summary": "自主红队渗透测试自动化代理工具"
+    },
+    {
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 107709,
+      "forks": 10150,
+      "stars_today": 3193,
+      "built_by": [
+        "claude",
+        "jrusso1020",
+        "vanceingalls",
+        "miguel-heygen",
+        "ukimsanov"
+      ],
+      "llm_summary": "AI驱动的开源视频编辑创作平台"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 273337,
+      "forks": 62643,
+      "stars_today": 672,
+      "built_by": [
+        "c2h5oh",
+        "kshitijk4poor",
+        "BearHuddleston",
+        "OutThisLife",
+        "teknium1"
+      ],
+      "llm_summary": "持续学习成长的智能代理助手系统"
+    },
+    {
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14420,
+      "forks": 2581,
+      "stars_today": 1216,
+      "built_by": [
+        "rdbtCVS",
+        "claude",
+        "kacpherek",
+        "ludovic111",
+        "levzzz5154"
+      ],
+      "llm_summary": "Rust语言重写的Minecraft游戏引擎"
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 18195,
+      "forks": 2140,
+      "stars_today": 2654,
+      "built_by": [
+        "GdUniverse",
+        "claude",
+        "wym572",
+        "1395490241lhj-code"
+      ],
+      "llm_summary": "跨平台成人内容聚合与播放客户端"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338885,
+      "forks": 30235,
+      "stars_today": 588,
+      "built_by": [
+        "claude",
+        "arittr",
+        "clkao",
+        "arimu1"
+      ],
+      "llm_summary": "智能代理技能开发与执行框架"
+    },
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 41533,
+      "forks": 2762,
+      "stars_today": 968,
+      "built_by": [
+        "claude",
+        "github-actions",
+        "ipedro",
+        "ousamabenyounes"
+      ],
+      "llm_summary": "AI编程上下文管理与优化插件"
+    },
+    {
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49620,
+      "forks": 8303,
+      "stars_today": 76,
+      "built_by": [
+        "Luciferbobo",
+        "CharlesJ-ABu",
+        "AnMakc",
+        "randyy179"
+      ],
+      "llm_summary": "金融市场语言理解与生成基础模型"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 348902,
+      "forks": 29637,
+      "stars_today": 953,
+      "built_by": [
+        "gabimoncha",
+        "claude",
+        "github-actions"
+      ],
+      "llm_summary": "工程师实用技能开发与共享平台"
+    },
+    {
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2193,
+      "forks": 254,
+      "stars_today": 621,
+      "built_by": [
+        "sedax90",
+        "d0dg3r",
+        "claude",
+        "cseda-gullivernet"
+      ],
+      "llm_summary": "快速原生Microsoft Teams聊天客户端"
+    },
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9448,
+      "forks": 1217,
+      "stars_today": 106,
+      "built_by": [
+        "vb-openai",
+        "Aismit",
+        "ashwinm-oai",
+        "cching-openai",
+        "gverma-openai"
+      ],
+      "llm_summary": "OpenAI功能扩展与应用插件系统"
+    }
+  ]
+}
