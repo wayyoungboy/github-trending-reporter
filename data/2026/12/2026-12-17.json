@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-17",
+  "total_repos": 12,
+  "repositories": [
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10289,
+      "forks": 1264,
+      "stars_today": 620,
+      "built_by": [
+        "Aismit",
+        "cching-openai",
+        "ashwinm-oai",
+        "gverma-openai",
+        "vb-openai"
+      ],
+      "llm_summary": "OpenAI插件系统，扩展AI应用能力"
+    },
+    {
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2679,
+      "forks": 287,
+      "stars_today": 825,
+      "built_by": [
+        "d0dg3r",
+        "sedax90",
+        "claude",
+        "cseda-gullivernet"
+      ],
+      "llm_summary": "Rust编写的快速原生Teams客户端"
+    },
+    {
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 108816,
+      "forks": 10146,
+      "stars_today": 2118,
+      "built_by": [
+        "ukimsanov",
+        "vanceingalls",
+        "jrusso1020",
+        "miguel-heygen",
+        "claude"
+      ],
+      "llm_summary": "开源AI视频编辑器，创作无限可能"
+    },
+    {
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 71510,
+      "forks": 7036,
+      "stars_today": 753,
+      "built_by": [
+        "neutmute",
+        "claude",
+        "shayangd"
+      ],
+      "llm_summary": "Claude Code最佳实践，提升编程能力"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 349820,
+      "forks": 29668,
+      "stars_today": 1313,
+      "built_by": [
+        "github-actions",
+        "claude",
+        "gabimoncha"
+      ],
+      "llm_summary": "工程师实用技能集合，提升效率"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18146,
+      "forks": 3112,
+      "stars_today": 2614,
+      "built_by": [
+        "PurpleCHOIms",
+        "ChazyTheBest",
+        "dependabot",
+        "claude",
+        "NetVar1337"
+      ],
+      "llm_summary": "红队自主黑客代理，安全测试利器"
+    },
+    {
+      "owner": "Zaneris",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1936,
+      "forks": 141,
+      "stars_today": 523,
+      "built_by": [
+        "MangoDevx",
+        "CXRommel",
+        "claude",
+        "snow-jallen"
+      ],
+      "llm_summary": "跨平台C#/.NET开源IDE开发工具"
+    },
+    {
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14900,
+      "forks": 2516,
+      "stars_today": 1040,
+      "built_by": [
+        "levzzz5154",
+        "ludovic111",
+        "rdbtCVS",
+        "claude",
+        "kacpherek"
+      ],
+      "llm_summary": "Rust重写的Minecraft，性能优化版"
+    },
+    {
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "stars": 10985,
+      "forks": 2360,
+      "stars_today": 173,
+      "built_by": [
+        "shantanu156",
+        "MubashirAziz1"
+      ],
+      "llm_summary": "生产级代理RAG实战课程"
+    },
+    {
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3394,
+      "forks": 3053,
+      "stars_today": 6,
+      "built_by": [
+        "MengqingCao",
+        "Potabk",
+        "wangxiyuan",
+        "MrZ20",
+        "zhangxinyuehfad"
+      ],
+      "llm_summary": "vLLM华为Ascend硬件社区插件"
+    },
+    {
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40550,
+      "forks": 1068,
+      "stars_today": 48,
+      "built_by": [
+        "knqyf263",
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7"
+      ],
+      "llm_summary": "容器与云环境安全漏洞扫描工具"
+    },
+    {
+      "owner": "gofiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40741,
+      "forks": 2238,
+      "stars_today": 33,
+      "built_by": [
+        "Fenny",
+        "claude",
+        "ReneWerner87",
+        "gaby",
+        "github-actions"
+      ],
+      "llm_summary": "Go语言编写的Express风格Web框架"
+    }
+  ]
+}
