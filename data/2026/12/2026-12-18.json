@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-18",
+  "total_repos": 11,
+  "repositories": [
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11374,
+      "forks": 1346,
+      "stars_today": 1248,
+      "built_by": [
+        "ashwinm-oai",
+        "Aismit",
+        "gverma-openai",
+        "vb-openai",
+        "cching-openai"
+      ],
+      "llm_summary": "OpenAI插件系统，扩展AI功能边界"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 351011,
+      "forks": 29758,
+      "stars_today": 1347,
+      "built_by": [
+        "gabimoncha",
+        "github-actions",
+        "claude"
+      ],
+      "llm_summary": "工程师实用技能集合，源自实战经验"
+    },
+    {
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72652,
+      "forks": 7106,
+      "stars_today": 1265,
+      "built_by": [
+        "shayangd",
+        "neutmute",
+        "claude"
+      ],
+      "llm_summary": "Claude编程最佳实践，提升代码质量"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6063,
+      "forks": 646,
+      "stars_today": 265,
+      "built_by": [
+        "markmcd",
+        "Giom-V",
+        "gemini-code-assist",
+        "thorwebdev",
+        "philschmid"
+      ],
+      "llm_summary": "Gemini API交互技能库，简化模型开发"
+    },
+    {
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3090,
+      "forks": 330,
+      "stars_today": 670,
+      "built_by": [
+        "cseda-gullivernet",
+        "sedax90",
+        "d0dg3r",
+        "claude"
+      ],
+      "llm_summary": "快速原生Teams客户端，Rust构建"
+    },
+    {
+      "owner": "gofiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 41005,
+      "forks": 2251,
+      "stars_today": 385,
+      "built_by": [
+        "Fenny",
+        "claude",
+        "gaby",
+        "ReneWerner87",
+        "github-actions"
+      ],
+      "llm_summary": "Go语言Express风格Web框架"
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65413,
+      "forks": 11585,
+      "stars_today": 218,
+      "built_by": [
+        "adeebshihadeh",
+        "sshane",
+        "deanlee",
+        "pd0wm",
+        "haraschax"
+      ],
+      "llm_summary": "机器人操作系统，升级汽车驾驶辅助"
+    },
+    {
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40850,
+      "forks": 1082,
+      "stars_today": 369,
+      "built_by": [
+        "simar7",
+        "knqyf263",
+        "nikpivkin",
+        "DmitriyLewen",
+        "dependabot"
+      ],
+      "llm_summary": "多环境安全漏洞扫描工具"
+    },
+    {
+      "owner": "Zaneris",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2182,
+      "forks": 153,
+      "stars_today": 386,
+      "built_by": [
+        "snow-jallen",
+        "MangoDevx",
+        "claude",
+        "CXRommel"
+      ],
+      "llm_summary": "跨平台C#开发IDE，功能全面强大"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19296,
+      "forks": 3258,
+      "stars_today": 1419,
+      "built_by": [
+        "claude",
+        "NetVar1337",
+        "ChazyTheBest",
+        "PurpleCHOIms",
+        "dependabot"
+      ],
+      "llm_summary": "红队自主黑客代理工具"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339868,
+      "forks": 30260,
+      "stars_today": 571,
+      "built_by": [
+        "claude",
+        "arimu1",
+        "arittr",
+        "clkao"
+      ],
+      "llm_summary": "代理技能框架与开发方法论"
+    }
+  ]
+}
