@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-19",
+  "total_repos": 13,
+  "repositories": [
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 352136,
+      "forks": 29854,
+      "stars_today": 1243,
+      "built_by": [
+        "gabimoncha",
+        "github-actions",
+        "claude"
+      ],
+      "llm_summary": "工程师实用技能库，提升工作效率必备"
+    },
+    {
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 4147,
+      "forks": 284,
+      "stars_today": 677,
+      "built_by": [
+        "mogheess",
+        "claude",
+        "ThomasKirst"
+      ],
+      "llm_summary": "代码生成电影级动态设计作品利器"
+    },
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12044,
+      "forks": 1412,
+      "stars_today": 1136,
+      "built_by": [
+        "ashwinm-oai",
+        "gverma-openai",
+        "cching-openai",
+        "vb-openai",
+        "Aismit"
+      ],
+      "llm_summary": "OpenAI官方插件系统扩展AI功能"
+    },
+    {
+      "owner": "php",
+      "name": "php-src",
+      "full_name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars": 41996,
+      "forks": 8565,
+      "stars_today": 24,
+      "built_by": [
+        "cmb69",
+        "nikic",
+        "dstogov",
+        "iliaal",
+        "weltling"
+      ],
+      "llm_summary": "PHP官方解释器核心源代码仓库"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6619,
+      "forks": 680,
+      "stars_today": 718,
+      "built_by": [
+        "philschmid",
+        "Giom-V",
+        "markmcd",
+        "thorwebdev",
+        "gemini-code-assist"
+      ],
+      "llm_summary": "Gemini API与模型交互开发技能库"
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65867,
+      "forks": 11619,
+      "stars_today": 719,
+      "built_by": [
+        "adeebshihadeh",
+        "deanlee",
+        "haraschax",
+        "sshane",
+        "pd0wm"
+      ],
+      "llm_summary": "机器人操作系统，升级300+款汽车驾驶辅助"
+    },
+    {
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 73653,
+      "forks": 7149,
+      "stars_today": 1184,
+      "built_by": [
+        "shayangd",
+        "claude",
+        "neutmute"
+      ],
+      "llm_summary": "Claude代码最佳实践与代理工程指南"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 340494,
+      "forks": 30302,
+      "stars_today": 712,
+      "built_by": [
+        "clkao",
+        "claude",
+        "arittr",
+        "arimu1"
+      ],
+      "llm_summary": "有效代理技能框架与开发方法论"
+    },
+    {
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "full_name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars": 4062,
+      "forks": 759,
+      "stars_today": 68,
+      "built_by": [
+        "maharanay22",
+        "yili-db",
+        "timothyw553",
+        "tdas",
+        "BenWilson2"
+      ],
+      "llm_summary": "开放多模态数据与AI目录系统"
+    },
+    {
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 10615,
+      "forks": 887,
+      "stars_today": 24,
+      "built_by": [
+        "yujonglee",
+        "duckduckhero",
+        "ComputelessComputer",
+        "devin-ai-integration",
+        "cursoragent"
+      ],
+      "llm_summary": "开源本地AI记事本，保护隐私会议内容"
+    },
+    {
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 41122,
+      "forks": 1092,
+      "stars_today": 323,
+      "built_by": [
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7",
+        "knqyf263"
+      ],
+      "llm_summary": "全方位安全漏洞与配置检测工具"
+    },
+    {
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3522,
+      "forks": 3080,
+      "stars_today": 22,
+      "built_by": [
+        "zhangxinyuehfad",
+        "Potabk",
+        "wangxiyuan",
+        "MengqingCao",
+        "MrZ20"
+      ],
+      "llm_summary": "华为昇腾平台vLLM硬件加速插件"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 3850,
+      "forks": 894,
+      "stars_today": 38,
+      "built_by": [
+        "ktangsali",
+        "coreyjadams",
+        "peterdsharpe",
+        "mnabian",
+        "CharlelieLrt"
+      ],
+      "llm_summary": "物理AI模型研究训练开源框架"
+    }
+  ]
+}
