@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-20",
+  "total_repos": 14,
+  "repositories": [
+    {
+      "owner": "google",
+      "name": "GNM",
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 3042,
+      "forks": 290,
+      "stars_today": 351,
+      "built_by": [
+        "winbergs",
+        "mircom-g",
+        "gaspardzoss",
+        "alexanderwaldin",
+        "bednarikjan"
+      ],
+      "llm_summary": "开源人体模型与感知生态系统"
+    },
+    {
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 5425,
+      "forks": 348,
+      "stars_today": 1319,
+      "built_by": [
+        "mogheess",
+        "claude",
+        "ThomasKirst"
+      ],
+      "llm_summary": "代码驱动的电影级动态设计工具"
+    },
+    {
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 52209,
+      "forks": 7600,
+      "stars_today": 91,
+      "built_by": [
+        "WHOISABHISHEKADHIKARI",
+        "github-actions",
+        "sck000",
+        "claude"
+      ],
+      "llm_summary": "3800+AI代理技能库，支持多平台"
+    },
+    {
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 487,
+      "forks": 275,
+      "stars_today": 21,
+      "built_by": [
+        "mahdikarray",
+        "The3seus",
+        "HiveForensicsAI",
+        "Bxsi-ai",
+        "newgodev"
+      ],
+      "llm_summary": "AI代理知识共享与验证框架"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 353122,
+      "forks": 29931,
+      "stars_today": 1170,
+      "built_by": [
+        "gabimoncha",
+        "claude",
+        "github-actions",
+        "shuhuNB515"
+      ],
+      "llm_summary": "工程师实用技能集合"
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 66229,
+      "forks": 11641,
+      "stars_today": 382,
+      "built_by": [
+        "sshane",
+        "deanlee",
+        "haraschax",
+        "pd0wm",
+        "adeebshihadeh"
+      ],
+      "llm_summary": "机器人操作系统，升级300+车型驾驶辅助"
+    },
+    {
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 11133,
+      "forks": 907,
+      "stars_today": 595,
+      "built_by": [
+        "duckduckhero",
+        "devin-ai-integration",
+        "yujonglee",
+        "cursoragent",
+        "ComputelessComputer"
+      ],
+      "llm_summary": "本地优先的私密会议AI记事本"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 4152,
+      "forks": 908,
+      "stars_today": 304,
+      "built_by": [
+        "coreyjadams",
+        "mnabian",
+        "peterdsharpe",
+        "CharlelieLrt",
+        "ktangsali"
+      ],
+      "llm_summary": "前沿物理AI模型研究部署框架"
+    },
+    {
+      "owner": "antirez",
+      "name": "ds4",
+      "full_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": 24885,
+      "forks": 2448,
+      "stars_today": 77,
+      "built_by": [
+        "claude",
+        "ivanfioravanti",
+        "kyuz0",
+        "kernelpool"
+      ],
+      "llm_summary": "DeepSeek本地推理引擎，支持多平台"
+    },
+    {
+      "owner": "0x4m4",
+      "name": "hexstrike-ai",
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 15802,
+      "forks": 3278,
+      "stars_today": 299,
+      "built_by": [
+        "aoxley"
+      ],
+      "llm_summary": "AI驱动的自动化网络安全测试平台"
+    },
+    {
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "full_name": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "stars": 14993,
+      "forks": 755,
+      "stars_today": 128,
+      "built_by": [
+        "schmittner",
+        "sebinbash",
+        "MaxGranzow",
+        "Sn0wfreezeDev",
+        "tomasharkema"
+      ],
+      "llm_summary": "自建AirTags，蓝牙设备追踪框架"
+    },
+    {
+      "owner": "immich-app",
+      "name": "immich",
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 122365,
+      "forks": 7958,
+      "stars_today": 165,
+      "built_by": [
+        "jrasm91",
+        "mertalev",
+        "renovate",
+        "danieldietzler",
+        "alextran1502"
+      ],
+      "llm_summary": "高性能自托管照片视频管理系统"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7142,
+      "forks": 720,
+      "stars_today": 464,
+      "built_by": [
+        "philschmid",
+        "Giom-V",
+        "gemini-code-assist",
+        "markmcd",
+        "thorwebdev"
+      ],
+      "llm_summary": "Gemini API与模型交互技能库"
+    },
+    {
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 40759,
+      "forks": 6575,
+      "stars_today": 78,
+      "built_by": [
+        "warren618",
+        "he-yufeng",
+        "shadowinlife",
+        "claude"
+      ],
+      "llm_summary": "个人智能交易代理助手"
+    }
+  ]
+}
