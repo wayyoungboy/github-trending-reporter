@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-24",
+  "total_repos": 23,
+  "repositories": [
+    {
+      "owner": "mlflow",
+      "name": "mlflow",
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 29625,
+      "forks": 6807,
+      "stars_today": 14,
+      "built_by": [
+        "B-Step62",
+        "harupy",
+        "Copilot",
+        "mlflow-app",
+        "claude"
+      ],
+      "llm_summary": "AI全生命周期管理平台"
+    },
+    {
+      "owner": "pydantic",
+      "name": "pydantic",
+      "full_name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "stars": 30236,
+      "forks": 3408,
+      "stars_today": 34,
+      "built_by": [
+        "dmontagu",
+        "Viicos",
+        "samuelcolvin",
+        "dependabot",
+        "sydney-runkle"
+      ],
+      "llm_summary": "基于类型提示的数据验证库"
+    },
+    {
+      "owner": "apache",
+      "name": "kafka",
+      "full_name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "stars": 34477,
+      "forks": 15793,
+      "stars_today": 17,
+      "built_by": [
+        "mjsax",
+        "hachikuji",
+        "guozhangwang",
+        "ijuma",
+        "dajac"
+      ],
+      "llm_summary": "分布式事件流处理平台"
+    },
+    {
+      "owner": "solidjs",
+      "name": "solid",
+      "full_name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "stars": 37219,
+      "forks": 1264,
+      "stars_today": 1,
+      "built_by": [
+        "claude",
+        "brenelz",
+        "ryansolid",
+        "cursoragent"
+      ],
+      "llm_summary": "声明式高效的前端UI框架"
+    },
+    {
+      "owner": "sveltejs",
+      "name": "svelte",
+      "full_name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars": 90258,
+      "forks": 5461,
+      "stars_today": 24,
+      "built_by": [
+        "Conduitry",
+        "github-actions",
+        "Rich-Harris",
+        "dummdidumm",
+        "trueadm"
+      ],
+      "llm_summary": "简洁高效的Web开发框架"
+    },
+    {
+      "owner": "golang",
+      "name": "go",
+      "full_name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "stars": 138429,
+      "forks": 19607,
+      "stars_today": 45,
+      "built_by": [
+        "rsc",
+        "griesemer",
+        "ianlancetaylor",
+        "robpike",
+        "bradfitz"
+      ],
+      "llm_summary": "简洁高效的系统编程语言"
+    },
+    {
+      "owner": "dmlc",
+      "name": "xgboost",
+      "full_name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "stars": 29190,
+      "forks": 9049,
+      "stars_today": 5,
+      "built_by": [
+        "pommedeterresautee",
+        "RAMitchell",
+        "chyunsu3",
+        "tqchen",
+        "trivialfis"
+      ],
+      "llm_summary": "高性能梯度提升算法库"
+    },
+    {
+      "owner": "vllm-project",
+      "name": "vllm",
+      "full_name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars": 99451,
+      "forks": 26730,
+      "stars_today": 55,
+      "built_by": [
+        "codex",
+        "mgoin",
+        "vllm-agent",
+        "claude",
+        "DarkLight1337"
+      ],
+      "llm_summary": "高效大语言模型推理引擎"
+    },
+    {
+      "owner": "n8n-io",
+      "name": "n8n",
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 215201,
+      "forks": 61971,
+      "stars_today": 139,
+      "built_by": [
+        "RicardoE105",
+        "janober",
+        "netroy",
+        "claude",
+        "ivov"
+      ],
+      "llm_summary": "可视化AI工作流自动化平台"
+    },
+    {
+      "owner": "electron",
+      "name": "electron",
+      "full_name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "stars": 124549,
+      "forks": 18021,
+      "stars_today": 17,
+      "built_by": [
+        "MarshallOfSound",
+        "nornagon",
+        "codebytere",
+        "kevinsawicki",
+        "zcbenz"
+      ],
+      "llm_summary": "跨平台桌面应用开发框架"
+    },
+    {
+      "owner": "eslint",
+      "name": "eslint",
+      "full_name": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "stars": 27787,
+      "forks": 5241,
+      "stars_today": 4,
+      "built_by": [
+        "not-an-aardvark",
+        "ilyavolodin",
+        "mysticatea",
+        "nzakas",
+        "mdjermanovic"
+      ],
+      "llm_summary": "JavaScript代码质量检测工具"
+    },
+    {
+      "owner": "ruvnet",
+      "name": "RuView",
+      "full_name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": 110144,
+      "forks": 14186,
+      "stars_today": 649,
+      "built_by": [
+        "dependabot",
+        "aepod",
+        "claude",
+        "proffesor-for-testing"
+      ],
+      "llm_summary": "WiFi信号智能感知系统"
+    },
+    {
+      "owner": "gohugoio",
+      "name": "hugo",
+      "full_name": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars": 90929,
+      "forks": 8494,
+      "stars_today": 14,
+      "built_by": [
+        "jmooring",
+        "anthonyfok",
+        "bep",
+        "spf13",
+        "dependabot"
+      ],
+      "llm_summary": "极速静态网站生成器"
+    },
+    {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 168745,
+      "forks": 17620,
+      "stars_today": 1249,
+      "built_by": [
+        "viettranx",
+        "mrgoonie",
+        "fivvvvvv",
+        "clark-cant",
+        "claude"
+      ],
+      "llm_summary": "AI驱动的跨平台UI设计助手"
+    },
+    {
+      "owner": "mongodb",
+      "name": "mongo",
+      "full_name": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "stars": 28801,
+      "forks": 5881,
+      "stars_today": 7,
+      "built_by": [
+        "RedBeard0531",
+        "erh",
+        "astaple",
+        "benety",
+        "dwight"
+      ],
+      "llm_summary": "高性能NoSQL数据库"
+    },
+    {
+      "owner": "keycloak",
+      "name": "keycloak",
+      "full_name": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "stars": 38637,
+      "forks": 9420,
+      "stars_today": 23,
+      "built_by": [
+        "patriot1burke",
+        "edewit",
+        "mposolda",
+        "dependabot",
+        "stianst"
+      ],
+      "llm_summary": "现代应用身份认证管理"
+    },
+    {
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8819,
+      "forks": 872,
+      "stars_today": 851,
+      "built_by": [
+        "johnson020202",
+        "itzzdev09",
+        "claude",
+        "cursoragent"
+      ],
+      "llm_summary": "网站API逆向工程工具"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 11333,
+      "forks": 938,
+      "stars_today": 2957,
+      "built_by": [
+        "samirn-dev",
+        "abhipi",
+        "sanjsomayajula",
+        "samsat701",
+        "ljoenvidia"
+      ],
+      "llm_summary": "AI计算机操作代理系统"
+    },
+    {
+      "owner": "earendil-works",
+      "name": "pi",
+      "full_name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 129048,
+      "forks": 16772,
+      "stars_today": 526,
+      "built_by": [
+        "badlogic",
+        "davidbrai",
+        "christianklotz",
+        "cristinaponcela",
+        "mitsuhiko"
+      ],
+      "llm_summary": "AI代理开发统一工具包"
+    },
+    {
+      "owner": "appwrite",
+      "name": "appwrite",
+      "full_name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "stars": 59260,
+      "forks": 5941,
+      "stars_today": 34,
+      "built_by": [
+        "ChiragAgg5k",
+        "HarshMN2345",
+        "eldadfux",
+        "abnegate",
+        "claude"
+      ],
+      "llm_summary": "全功能开源后端即服务"
+    },
+    {
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60464,
+      "forks": 4682,
+      "stars_today": 414,
+      "built_by": [
+        "chethanuk",
+        "Qiyuanqiii",
+        "lizhengfeng101",
+        "wu21-web",
+        "stay-foolish-forever"
+      ],
+      "llm_summary": "企业级AI代码审查系统"
+    },
+    {
+      "owner": "mrdoob",
+      "name": "three.js",
+      "full_name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars": 122364,
+      "forks": 37475,
+      "stars_today": 150,
+      "built_by": [
+        "alteredq",
+        "Mugen87",
+        "sunag",
+        "WestLangley"
+      ],
+      "llm_summary": "强大Web 3D图形库"
+    },
+    {
+      "owner": "evanw",
+      "name": "esbuild",
+      "full_name": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "stars": 40340,
+      "forks": 1448,
+      "stars_today": 4,
+      "built_by": [
+        "viankakrisna",
+        "jridgewell",
+        "rtsao",
+        "magic-akari"
+      ],
+      "llm_summary": "极速Web应用打包工具"
+    }
+  ]
+}
