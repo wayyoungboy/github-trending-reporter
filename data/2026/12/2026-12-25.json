@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-25",
+  "total_repos": 18,
+  "repositories": [
+    {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 170347,
+      "forks": 17745,
+      "stars_today": 1251,
+      "built_by": [
+        "claude",
+        "fivvvvvv",
+        "viettranx",
+        "clark-cant",
+        "mrgoonie"
+      ],
+      "llm_summary": "AI助力多平台专业UI/UX设计"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9525,
+      "forks": 598,
+      "stars_today": 560,
+      "built_by": [
+        "philschmid",
+        "bebechien",
+        "genevieve-h"
+      ],
+      "llm_summary": "Gemini模型演示构建工具集"
+    },
+    {
+      "owner": "google",
+      "name": "skills",
+      "full_name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 27508,
+      "forks": 2275,
+      "stars_today": 267,
+      "built_by": [
+        "cloud-ix-copybara",
+        "holtskinner",
+        "rsamborski",
+        "martinvarelaj",
+        "helloeve"
+      ],
+      "llm_summary": "Google产品智能代理技能库"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 12441,
+      "forks": 1059,
+      "stars_today": 1669,
+      "built_by": [
+        "samsat701",
+        "samirn-dev",
+        "ljoenvidia",
+        "abhipi",
+        "sanjsomayajula"
+      ],
+      "llm_summary": "NVIDIA跨平台计算机智能代理"
+    },
+    {
+      "owner": "earendil-works",
+      "name": "pi",
+      "full_name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 129473,
+      "forks": 16823,
+      "stars_today": 422,
+      "built_by": [
+        "mitsuhiko",
+        "davidbrai",
+        "cristinaponcela",
+        "christianklotz",
+        "badlogic"
+      ],
+      "llm_summary": "统一AI代理工具包与编码助手"
+    },
+    {
+      "owner": "stablyai",
+      "name": "orca",
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 211354,
+      "forks": 13724,
+      "stars_today": 3035,
+      "built_by": [
+        "Jinwoo-H",
+        "OrcaWin",
+        "brennanb2025",
+        "AmethystLiang",
+        "nwparker"
+      ],
+      "llm_summary": "多平台AI机器人舰队管理系统"
+    },
+    {
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10262,
+      "forks": 957,
+      "stars_today": 986,
+      "built_by": [
+        "claude",
+        "cursoragent",
+        "itzzdev09",
+        "johnson020202"
+      ],
+      "llm_summary": "网站API逆向工程工具"
+    },
+    {
+      "owner": "f",
+      "name": "prompts.chat",
+      "full_name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 181242,
+      "forks": 22937,
+      "stars_today": 127,
+      "built_by": [
+        "ersinkoc",
+        "devisasari",
+        "giorgiop",
+        "sinansonmez"
+      ],
+      "llm_summary": "社区共享ChatGPT提示词库"
+    },
+    {
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102038,
+      "forks": 14852,
+      "stars_today": 450,
+      "built_by": [
+        "maxwbuckley",
+        "claude",
+        "KRSHH",
+        "kier007"
+      ],
+      "llm_summary": "一键实时人脸交换与深度伪造"
+    },
+    {
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60914,
+      "forks": 4708,
+      "stars_today": 444,
+      "built_by": [
+        "lizhengfeng101",
+        "wu21-web",
+        "chethanuk",
+        "Qiyuanqiii",
+        "stay-foolish-forever"
+      ],
+      "llm_summary": "阿里巴巴级混合架构代码审查工具"
+    },
+    {
+      "owner": "BerriAI",
+      "name": "litellm",
+      "full_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65820,
+      "forks": 14385,
+      "stars_today": 75,
+      "built_by": [
+        "yuneng-berri",
+        "ishaan-jaff",
+        "mateo-berri",
+        "devin-ai-integration",
+        "Sameerlite"
+      ],
+      "llm_summary": "轻量级多LLM API网关"
+    },
+    {
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14243,
+      "forks": 1054,
+      "stars_today": 373,
+      "built_by": [
+        "cursoragent",
+        "ComputelessComputer",
+        "devin-ai-integration",
+        "duckduckhero",
+        "yujonglee"
+      ],
+      "llm_summary": "本地优先AI会议记事本"
+    },
+    {
+      "owner": "anthropics",
+      "name": "skills",
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 211962,
+      "forks": 24706,
+      "stars_today": 414,
+      "built_by": [
+        "claude",
+        "ericharmeling",
+        "rlancemartin",
+        "klazuka",
+        "cj-ant"
+      ],
+      "llm_summary": "Anthropic智能代理技能库"
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 111177,
+      "forks": 18378,
+      "stars_today": 1051,
+      "built_by": [
+        "claude",
+        "maria-rcks",
+        "t3dotgg",
+        "juliusmarminge",
+        "only21mil"
+      ],
+      "llm_summary": "跨设备AI编码工具控制器"
+    },
+    {
+      "owner": "anthropics",
+      "name": "sandbox-runtime",
+      "full_name": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "stars": 8437,
+      "forks": 760,
+      "stars_today": 435,
+      "built_by": [
+        "ig-ant",
+        "elhajjj",
+        "ronleizrowice-ant",
+        "shawnm-anthropic",
+        "ollie-anthropic"
+      ],
+      "llm_summary": "轻量级进程沙箱工具"
+    },
+    {
+      "owner": "pydantic",
+      "name": "monty",
+      "full_name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 9908,
+      "forks": 586,
+      "stars_today": 118,
+      "built_by": [
+        "jaheba",
+        "samuelcolvin",
+        "claude",
+        "davidhewitt",
+        "rewitt94"
+      ],
+      "llm_summary": "AI代码安全执行沙箱"
+    },
+    {
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 17135,
+      "forks": 2474,
+      "stars_today": 361,
+      "built_by": [
+        "claude",
+        "rudycelekli",
+        "SanderYaz"
+      ],
+      "llm_summary": "中英双语AI新闻雷达"
+    },
+    {
+      "owner": "x119",
+      "name": "OpenIHU",
+      "full_name": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "description": "Take control of your Volvo.",
+      "language": "Python",
+      "stars": 252,
+      "forks": 53,
+      "stars_today": 37,
+      "built_by": [
+        "claude"
+      ],
+      "llm_summary": "沃尔沃汽车远程控制工具"
+    }
+  ]
+}
