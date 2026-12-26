@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-26",
+  "total_repos": 15,
+  "repositories": [
+    {
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 18309,
+      "forks": 2584,
+      "stars_today": 950,
+      "built_by": [
+        "rudycelekli",
+        "claude",
+        "SanderYaz"
+      ],
+      "llm_summary": "AI双语新闻雷达，每日生成个性化简报"
+    },
+    {
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 78008,
+      "forks": 3245,
+      "stars_today": 2375,
+      "built_by": [
+        "claude",
+        "HuanLinOTO",
+        "zasx77771"
+      ],
+      "llm_summary": "集成多AI模型，手机本地运行可远程控电脑"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10269,
+      "forks": 639,
+      "stars_today": 870,
+      "built_by": [
+        "ASCCJR",
+        "bebechien",
+        "philschmid",
+        "genevieve-h"
+      ],
+      "llm_summary": "Gemini模型演示构建与复现工具集"
+    },
+    {
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61321,
+      "forks": 4741,
+      "stars_today": 469,
+      "built_by": [
+        "chethanuk",
+        "stay-foolish-forever",
+        "Qiyuanqiii",
+        "lizhengfeng101",
+        "wu21-web"
+      ],
+      "llm_summary": "阿里级安全高效代码审查工具，精确行级分析"
+    },
+    {
+      "owner": "mlflow",
+      "name": "mlflow",
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30356,
+      "forks": 6847,
+      "stars_today": 69,
+      "built_by": [
+        "B-Step62",
+        "claude",
+        "mlflow-app",
+        "harupy",
+        "Copilot"
+      ],
+      "llm_summary": "开源AI工程平台，管理AI应用全生命周期"
+    },
+    {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 171929,
+      "forks": 17879,
+      "stars_today": 1962,
+      "built_by": [
+        "clark-cant",
+        "fivvvvvv",
+        "claude",
+        "viettranx",
+        "mrgoonie"
+      ],
+      "llm_summary": "AI赋能跨平台专业UI/UX设计智能"
+    },
+    {
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 11717,
+      "forks": 1081,
+      "stars_today": 1504,
+      "built_by": [
+        "cursoragent",
+        "claude",
+        "johnson020202",
+        "itzzdev09"
+      ],
+      "llm_summary": "网站逆向生成类型化API客户端"
+    },
+    {
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "full_name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 3815,
+      "forks": 347,
+      "stars_today": 281,
+      "built_by": [
+        "claude",
+        "Mongey",
+        "baudneo",
+        "Nt-f"
+      ],
+      "llm_summary": "Echo设备变身本地Home Assistant语音卫星"
+    },
+    {
+      "owner": "ccch1mneyyy",
+      "name": "dsh-TUI",
+      "full_name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "language": "TypeScript",
+      "stars": 9707,
+      "forks": 470,
+      "stars_today": 83,
+      "built_by": [
+        "Nagi-ovo",
+        "claude",
+        "CikeSeven",
+        "T-Auto"
+      ],
+      "llm_summary": "高性能低占用TUI插件，流畅鼠标交互体验"
+    },
+    {
+      "owner": "pydantic",
+      "name": "monty",
+      "full_name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 10270,
+      "forks": 606,
+      "stars_today": 294,
+      "built_by": [
+        "rewitt94",
+        "davidhewitt",
+        "claude",
+        "samuelcolvin",
+        "jaheba"
+      ],
+      "llm_summary": "Rust编写安全Python沙箱，运行AI代码更安全"
+    },
+    {
+      "owner": "armanlife",
+      "name": "arman-vpn-client",
+      "full_name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "stars": 2555,
+      "forks": 160,
+      "stars_today": 340,
+      "built_by": [
+        "EVOL-ution",
+        "EbiDevSharp",
+        "hosni",
+        "mehdichamani"
+      ],
+      "llm_summary": "多平台非官方Firefox VPN客户端"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26122,
+      "forks": 1717,
+      "stars_today": 354,
+      "built_by": [
+        "i-subham23",
+        "ankit-thesys",
+        "claude",
+        "zahlekhan",
+        "AbhinRustagi"
+      ],
+      "llm_summary": "生成式UI开放标准，打造未来界面"
+    },
+    {
+      "owner": "BerriAI",
+      "name": "litellm",
+      "full_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 66084,
+      "forks": 14423,
+      "stars_today": 271,
+      "built_by": [
+        "mateo-berri",
+        "ishaan-jaff",
+        "Sameerlite",
+        "yuneng-berri",
+        "devin-ai-integration"
+      ],
+      "llm_summary": "快速轻量AI网关，统一管理百种LLM API"
+    },
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 7485,
+      "forks": 737,
+      "stars_today": 142,
+      "built_by": [
+        "claude"
+      ],
+      "llm_summary": "AI代理技能，一键生成可玩2D游戏"
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 112410,
+      "forks": 18516,
+      "stars_today": 1281,
+      "built_by": [
+        "maria-rcks",
+        "juliusmarminge",
+        "only21mil",
+        "t3dotgg",
+        "claude"
+      ],
+      "llm_summary": "跨平台控制Claude Code等AI工具的最佳方式"
+    }
+  ]
+}
