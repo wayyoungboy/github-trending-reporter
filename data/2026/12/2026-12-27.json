@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-27",
+  "total_repos": 15,
+  "repositories": [
+    {
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19769,
+      "forks": 2726,
+      "stars_today": 1276,
+      "built_by": [
+        "claude",
+        "rudycelekli",
+        "SanderYaz"
+      ],
+      "llm_summary": "AI驱动的个性化新闻雷达，生成中英文简报"
+    },
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 8133,
+      "forks": 773,
+      "stars_today": 512,
+      "built_by": [
+        "claude"
+      ],
+      "llm_summary": "AI将请求转化为2D游戏艺术与可玩浏览器游戏"
+    },
+    {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 173129,
+      "forks": 17964,
+      "stars_today": 1299,
+      "built_by": [
+        "fivvvvvv",
+        "mrgoonie",
+        "claude",
+        "viettranx",
+        "clark-cant"
+      ],
+      "llm_summary": "AI提供设计智能，构建跨平台专业UI/UX"
+    },
+    {
+      "owner": "google",
+      "name": "or-tools",
+      "full_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15394,
+      "forks": 2690,
+      "stars_today": 207,
+      "built_by": [
+        "Mizux",
+        "sgatto",
+        "lperron",
+        "furnon",
+        "gchatelet"
+      ],
+      "llm_summary": "谷歌运筹学优化工具集，解决复杂问题"
+    },
+    {
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 13063,
+      "forks": 1198,
+      "stars_today": 1380,
+      "built_by": [
+        "cursoragent",
+        "claude",
+        "johnson020202",
+        "itzzdev09"
+      ],
+      "llm_summary": "将网站反向工程为类型化API客户端"
+    },
+    {
+      "owner": "anthropics",
+      "name": "claude-code-action",
+      "full_name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 11047,
+      "forks": 2422,
+      "stars_today": 253,
+      "built_by": [
+        "mhegazy",
+        "ltawfik",
+        "actions-user",
+        "claude",
+        "ashwin-ant"
+      ],
+      "llm_summary": "Claude代码操作工具，提升开发效率"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26889,
+      "forks": 1754,
+      "stars_today": 938,
+      "built_by": [
+        "zahlekhan",
+        "ankit-thesys",
+        "AbhinRustagi",
+        "claude",
+        "i-subham23"
+      ],
+      "llm_summary": "生成式UI的开放标准与实现框架"
+    },
+    {
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61952,
+      "forks": 4799,
+      "stars_today": 433,
+      "built_by": [
+        "Qiyuanqiii",
+        "wu21-web",
+        "chethanuk",
+        "stay-foolish-forever",
+        "lizhengfeng101"
+      ],
+      "llm_summary": "阿里大规模使用的混合架构代码审查工具"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10838,
+      "forks": 667,
+      "stars_today": 740,
+      "built_by": [
+        "bebechien",
+        "genevieve-h",
+        "philschmid",
+        "ASCCJR"
+      ],
+      "llm_summary": "构建和重现Gemini模型演示的工具集"
+    },
+    {
+      "owner": "future-agi",
+      "name": "future-agi",
+      "full_name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 6539,
+      "forks": 804,
+      "stars_today": 906,
+      "built_by": [
+        "nik13",
+        "khushalsonawat",
+        "NVJKKartik",
+        "claude",
+        "commitPirate"
+      ],
+      "llm_summary": "开源端到端平台，评估改进AI代理应用"
+    },
+    {
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7343,
+      "forks": 1122,
+      "stars_today": 71,
+      "built_by": [
+        "Prasadkurapati",
+        "claude",
+        "dependabot"
+      ],
+      "llm_summary": "Claude技能助力LinkedIn内容创作与分析"
+    },
+    {
+      "owner": "meta",
+      "name": "astryx",
+      "full_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 37877,
+      "forks": 2873,
+      "stars_today": 183,
+      "built_by": [
+        "rubyycheung",
+        "vjeux",
+        "cixzhang",
+        "josephfarina",
+        "github-actions"
+      ],
+      "llm_summary": "完全可定制且AI代理就绪的设计系统"
+    },
+    {
+      "owner": "RxinnotRstar",
+      "name": "Rxinns-video-museum",
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "stars": 6369,
+      "forks": 392,
+      "stars_today": 930,
+      "built_by": [
+        "Arctic-Ice67",
+        "BUGDey",
+        "xyss415",
+        "huangguiniab"
+      ],
+      "llm_summary": "收录各类奇特视频的在线博物馆"
+    },
+    {
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 86435,
+      "forks": 7070,
+      "stars_today": 71,
+      "built_by": [
+        "myhloli",
+        "Sidney233",
+        "claude",
+        "dt-yy",
+        "github-actions"
+      ],
+      "llm_summary": "将复杂文档转换为LLM就绪的markdown/JSON"
+    },
+    {
+      "owner": "agegr",
+      "name": "pi-web",
+      "full_name": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9341,
+      "forks": 1421,
+      "stars_today": 157,
+      "built_by": [
+        "shani-singh1",
+        "cursoragent",
+        "claude",
+        "Zhangs-11"
+      ],
+      "llm_summary": "pi编码代理的Web交互界面"
+    }
+  ]
+}
