@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-30",
+  "total_repos": 11,
+  "repositories": [
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 13456,
+      "forks": 1096,
+      "stars_today": 2086,
+      "built_by": [
+        "AUMANSH",
+        "KaustubhRai-89",
+        "rudycelekli",
+        "claude"
+      ]
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 30679,
+      "forks": 5393,
+      "stars_today": 2508,
+      "built_by": [
+        "cursor",
+        "NetVar1337",
+        "PurpleCHOIms",
+        "cursoragent",
+        "claude"
+      ]
+    },
+    {
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 23995,
+      "forks": 3098,
+      "stars_today": 1197,
+      "built_by": [
+        "rudycelekli",
+        "claude",
+        "arjunbattula17",
+        "AdithyanandanArun"
+      ]
+    },
+    {
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 5347,
+      "forks": 2196,
+      "stars_today": 1877,
+      "built_by": [
+        "github-actions",
+        "teest114514",
+        "claude",
+        "muzi-xiaoren"
+      ]
+    },
+    {
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 8079,
+      "forks": 611,
+      "stars_today": 295,
+      "built_by": [
+        "JimGHTB12",
+        "Sarverott",
+        "claude",
+        "SirSicard"
+      ]
+    },
+    {
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 96787,
+      "forks": 11867,
+      "stars_today": 280,
+      "built_by": [
+        "wangq8",
+        "chanx88",
+        "cike8899",
+        "JinHai-CN",
+        "KevinHuSh"
+      ]
+    },
+    {
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 130521,
+      "forks": 11713,
+      "stars_today": 1676,
+      "built_by": [
+        "LohseZSai",
+        "claude",
+        "remote-controlled-man",
+        "nyxst4ck"
+      ]
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 361104,
+      "forks": 30559,
+      "stars_today": 1134,
+      "built_by": [
+        "joelhooks",
+        "github-actions",
+        "claude",
+        "shitratgit"
+      ]
+    },
+    {
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 133179,
+      "forks": 8159,
+      "stars_today": 561,
+      "built_by": [
+        "github-actions",
+        "cursoragent",
+        "claude",
+        "abdulwahabone"
+      ]
+    },
+    {
+      "owner": "HeyPuter",
+      "name": "everything",
+      "full_name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 17827,
+      "forks": 1707,
+      "stars_today": 692,
+      "built_by": [
+        "jelveh",
+        "tokg-venv",
+        "claude",
+        "Salazareo"
+      ]
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277621,
+      "forks": 63850,
+      "stars_today": 390,
+      "built_by": [
+        "BearHuddleston",
+        "OutThisLife",
+        "c2h5oh",
+        "kshitijk4poor",
+        "teknium1"
+      ]
+    }
+  ]
+}
