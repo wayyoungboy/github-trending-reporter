@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-01",
+  "total_repos": 11,
+  "repositories": [
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 16090,
+      "forks": 1306,
+      "stars_today": 1260,
+      "built_by": [
+        "claude",
+        "hwl668",
+        "freespace8",
+        "rudycelekli"
+      ]
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 363739,
+      "forks": 30757,
+      "stars_today": 1489,
+      "built_by": [
+        "claude",
+        "joelhooks",
+        "shitratgit",
+        "github-actions"
+      ]
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 56071,
+      "forks": 6619,
+      "stars_today": 207,
+      "built_by": [
+        "ajmallesh",
+        "keygraphVarun",
+        "ezl-keygraph",
+        "claude",
+        "george-keygraph"
+      ]
+    },
+    {
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 90700,
+      "forks": 7279,
+      "stars_today": 968,
+      "built_by": [
+        "Sidney233",
+        "dt-yy",
+        "github-actions",
+        "claude",
+        "myhloli"
+      ]
+    },
+    {
+      "owner": "soxoj",
+      "name": "maigret",
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 43058,
+      "forks": 3581,
+      "stars_today": 152,
+      "built_by": [
+        "kustermariocoding",
+        "GeneralTony007",
+        "dependabot"
+      ]
+    },
+    {
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 227492,
+      "forks": 11863,
+      "stars_today": 1189,
+      "built_by": [
+        "rafaelsideguide",
+        "capy-ai",
+        "nickscamara",
+        "mogery",
+        "abimaelmartell"
+      ]
+    },
+    {
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9738,
+      "forks": 697,
+      "stars_today": 318,
+      "built_by": [
+        "claude",
+        "SirSicard",
+        "JimGHTB12",
+        "Sarverott"
+      ]
+    },
+    {
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8815,
+      "forks": 601,
+      "stars_today": 35,
+      "built_by": [
+        "grutt",
+        "mnafees",
+        "mrkaye97",
+        "abelanger5",
+        "dependabot"
+      ]
+    },
+    {
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars": 88375,
+      "forks": 12658,
+      "stars_today": 376,
+      "built_by": [
+        "MagicCube",
+        "hetaoBackend",
+        "WillemJiang",
+        "claude",
+        "henry-byted"
+      ]
+    },
+    {
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 7982,
+      "forks": 562,
+      "stars_today": 1774,
+      "built_by": [
+        "claude",
+        "Unbistrackted",
+        "Catnip202X",
+        "steppergg"
+      ]
+    },
+    {
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 28107,
+      "forks": 2214,
+      "stars_today": 213,
+      "built_by": [
+        "yiranyyu",
+        "YuzaChongyi",
+        "yaoyuanTHU",
+        "tc-mb",
+        "iceflame89"
+      ]
+    }
+  ]
+}
