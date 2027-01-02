@@ -1,0 +1,284 @@
+{
+  "date": "2027-01-02",
+  "total_repos": 15,
+  "repositories": [
+    {
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 9831,
+      "forks": 658,
+      "stars_today": 1564,
+      "built_by": [
+        "steppergg",
+        "Unbistrackted",
+        "Catnip202X",
+        "claude"
+      ],
+      "llm_summary": "解锁NVIDIA GPU的UEFI预驱动程序"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 365033,
+      "forks": 30860,
+      "stars_today": 1051,
+      "built_by": [
+        "github-actions",
+        "shitratgit",
+        "joelhooks",
+        "claude"
+      ],
+      "llm_summary": "工程师实用技能集合，源自实践"
+    },
+    {
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 228478,
+      "forks": 11929,
+      "stars_today": 909,
+      "built_by": [
+        "capy-ai",
+        "nickscamara",
+        "abimaelmartell",
+        "rafaelsideguide",
+        "mogery"
+      ],
+      "llm_summary": "连接AI代理与网络的知识基础设施"
+    },
+    {
+      "owner": "t8y2",
+      "name": "motty",
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 7014,
+      "forks": 634,
+      "stars_today": 124,
+      "built_by": [
+        "DeanCen",
+        "Ezreal-byte",
+        "ken0912",
+        "docooler"
+      ],
+      "llm_summary": "集成远程连接与AI助手的多功能工具"
+    },
+    {
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42530,
+      "forks": 2816,
+      "stars_today": 45,
+      "built_by": [
+        "three-foxes-in-a-trenchcoat",
+        "github-actions",
+        "dependabot",
+        "claude"
+      ],
+      "llm_summary": "一键查找适合硬件的AI模型"
+    },
+    {
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 28411,
+      "forks": 2230,
+      "stars_today": 362,
+      "built_by": [
+        "iceflame89",
+        "YuzaChongyi",
+        "yiranyyu",
+        "yaoyuanTHU",
+        "tc-mb"
+      ],
+      "llm_summary": "多模态交互的智能体模型"
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 56523,
+      "forks": 6657,
+      "stars_today": 444,
+      "built_by": [
+        "george-keygraph",
+        "ajmallesh",
+        "keygraphVarun",
+        "ezl-keygraph",
+        "claude"
+      ],
+      "llm_summary": "AI驱动的Web应用渗透测试工具"
+    },
+    {
+      "owner": "soxoj",
+      "name": "maigret",
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 43862,
+      "forks": 3632,
+      "stars_today": 684,
+      "built_by": [
+        "GeneralTony007",
+        "kustermariocoding",
+        "dependabot"
+      ],
+      "llm_summary": "跨网站个人信息收集工具"
+    },
+    {
+      "owner": "google",
+      "name": "osv-scanner",
+      "full_name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+      "language": "Go",
+      "stars": 12697,
+      "forks": 983,
+      "stars_today": 144,
+      "built_by": [
+        "renovate-bot",
+        "G-Rath",
+        "cuixq",
+        "osv-robot",
+        "another-rex"
+      ],
+      "llm_summary": "基于Go的快速漏洞扫描工具"
+    },
+    {
+      "owner": "LadybirdBrowser",
+      "name": "ladybird",
+      "full_name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73672,
+      "forks": 3563,
+      "stars_today": 161,
+      "built_by": [
+        "trflynn89",
+        "shannonbooth",
+        "AtkinsSJ",
+        "awesomekling",
+        "kalenikaliaksandr"
+      ],
+      "llm_summary": "真正独立的网页浏览器"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86652,
+      "forks": 8136,
+      "stars_today": 200,
+      "built_by": [
+        "oobabooga",
+        "danielhanchen",
+        "shimmyshimmer",
+        "NilayYadav",
+        "pre-commit-ci"
+      ],
+      "llm_summary": "本地运行训练大模型的多功能工具"
+    },
+    {
+      "owner": "huggingface",
+      "name": "speech-to-speech",
+      "full_name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars": 14824,
+      "forks": 1816,
+      "stars_today": 195,
+      "built_by": [
+        "salignatmoandal",
+        "andimarafioti",
+        "jackboyla",
+        "A-Mahla",
+        "eustlb"
+      ],
+      "llm_summary": "开源语音代理构建工具"
+    },
+    {
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 9194,
+      "forks": 623,
+      "stars_today": 309,
+      "built_by": [
+        "mnafees",
+        "mrkaye97",
+        "abelanger5",
+        "grutt",
+        "dependabot"
+      ],
+      "llm_summary": "任务与AI代理编排引擎"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "full_name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": 5976,
+      "forks": 527,
+      "stars_today": 177,
+      "built_by": [
+        "YMuskrat",
+        "rng1995",
+        "chrisknvidia",
+        "claude",
+        "Afloat16"
+      ],
+      "llm_summary": "AI代理技能与插件评估框架"
+    },
+    {
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "full_name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars": 56823,
+      "forks": 2967,
+      "stars_today": 397,
+      "built_by": [
+        "Copilot",
+        "EnderRomantice",
+        "joyalgeorgekj",
+        "PedroMarianoAlmeida"
+      ],
+      "llm_summary": "React动画交互组件库"
+    }
+  ]
+}
